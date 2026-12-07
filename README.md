@@ -1,7 +1,5 @@
 # Calculate Laterals for Carlson
 
-This program is **free** and **open source**. No licenses apply to this program.
-
 This is a custom application for Carlson with IntelliCAD 2026. It calculates the station, offset, and finished grade elevation of all laterals at a given offset from a given centerline. It then parses and reorganizes all of the results in a human-readable format that can be quickly imported to many different industry-standard tools for stakeout.
 
 ## To load this application:
